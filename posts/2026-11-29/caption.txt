@@ -1,0 +1,7 @@
+Pilote Nvidia et écran noir : le nouveau pilote GeForce 621.40, censé corriger le bug qui usait les SSD, provoque selon des joueurs des écrans noirs, des scintillements et des pertes de signal, surtout sur les cartes RTX 50. Nvidia n'a pas encore confirmé, et la presse spécialisée conseille de revenir au pilote 617.42 en cas de souci.
+
+Et toi, tu mets à jour tes pilotes direct ou tu attends ? 👇
+
+Source : HotHardware (27 novembre), Wccftech (26 novembre) et Génération NT (27 novembre).
+
+#actutech #gamingfr #nvidia #rtx50 #pcgamer
