@@ -1,2 +1,3 @@
-statut : en cours
-date : 2026-12-03T06:59:46Z
+statut : publié
+date : 2026-12-03T07:00:48Z
+id : 18096514430285108
