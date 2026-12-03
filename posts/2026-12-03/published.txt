@@ -1,2 +1,3 @@
-statut : en cours
-date : 2026-12-03T06:58:49Z
+statut : incertain
+date : 2026-12-03T06:59:46Z
+erreur : Instagram write action failed for account 17841423347282008: Application request limit reached: Wir schränken bestimmte Handlungen ein, um unsere Community zu schützen. Sag uns, wenn wir deiner Meinung nach einen Fehler gemacht haben.
