@@ -1,3 +1,4 @@
-statut : en cours
-date : 2026-12-04 07:59 CET
+statut : publié
+date : 2026-12-04 08:00 CET
 commit média : d703084c26548d64bb33405653ab7dc95cda9551
+identifiant Instagram : 17917902873487199
