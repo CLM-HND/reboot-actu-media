@@ -1,3 +1,4 @@
-statut : en cours
-date : 2026-12-06 07:59:42 CET
+statut : publié
+identifiant : 18132862423889892
+date : 2026-12-06 08:00:58 CET
 commit média : e8b39622187fc58b2ae7e38fd433c687cb700b5d
