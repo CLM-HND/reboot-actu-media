@@ -1,3 +1,5 @@
-statut : en cours
-date : 2026-12-08 07:59:19 CET
+statut : incertain
+date : 2026-12-08 08:00:43 CET
 commit média : 71171efc00f6f0112fb4ef5cf273c939c467daad
+erreur : Error calling tool 'execute_action': Instagram write action failed for account 17841423347282008: Application request limit reached: Wir schränken bestimmte Handlungen ein, um unsere Community zu schützen. Sag uns, wenn wir deiner Meinung nach einen Fehler gemacht haben.
+note : un seul appel effectué, aucun nouvel essai. À vérifier manuellement sur Instagram.
