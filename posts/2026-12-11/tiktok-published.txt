@@ -1,1 +1,5 @@
-statut : en cours
+statut : publié (programmé)
+heure programmée : 2026-12-11T12:20:00+01:00
+metricool_id : 463755179
+uuid : -8758704125301600798
+plannerUrl : https://app.metricool.com/planner/calendar?blogId=8071426&openWithPostUuid=-8758704125301600798
