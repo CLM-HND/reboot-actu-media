@@ -1,2 +1,3 @@
-statut : en cours
-date : 2026-12-11T07:57:53+01:00
+statut : incertain
+erreur : Error calling tool 'execute_action': Instagram write action failed for account 17841423347282008: Application request limit reached: Wir schränken bestimmte Handlungen ein, um unsere Community zu schützen. Sag uns, wenn wir deiner Meinung nach einen Fehler gemacht haben.
+note : appel unique create_carousel_post, non réessayé — vérifier sur Instagram si le carrousel est en ligne.
