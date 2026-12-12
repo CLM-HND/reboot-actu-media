@@ -1,1 +1,5 @@
-statut : en cours
+statut : publié (programmé)
+heure programmée : 2026-12-12 12:22 Europe/Paris
+id Metricool : 465071002 (uuid 6327038748428419159)
+plannerUrl : https://app.metricool.com/planner/calendar?blogId=8071426&openWithPostUuid=6327038748428419159
+média : reel.mp4 (commit 2ed0e33ee8fbd1fd96922328122319d245e2ba0a)
