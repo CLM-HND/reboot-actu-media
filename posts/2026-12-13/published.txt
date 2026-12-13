@@ -1,3 +1,4 @@
-statut : en cours
-date : 2026-12-13 07:57:51 CET
+statut : publié
+media_id : 18114869318525030
+date : 2026-12-13 07:59:22 CET
 commit média : 0144a96c2532008a64f96414979506c11c4382f4
