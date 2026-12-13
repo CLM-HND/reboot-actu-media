@@ -1,2 +1,6 @@
-statut : en cours
-début : 2026-12-13 12:11:28 CET
+statut : publié (programmé dans Metricool)
+heure programmée : 2026-12-13 12:22:00 Europe/Paris
+post_id : 466115441
+uuid : -4568259866491859155
+plannerUrl : https://app.metricool.com/planner/calendar?blogId=8071426&openWithPostUuid=-4568259866491859155
+média : reel.mp4 @ 3e9bed3c3ecd1d5504a3d05609bbd72b453b8040
