@@ -1,0 +1,7 @@
+Discord change d'appli : avec Phoenix, la messagerie des gamers a été recodée de zéro en Rust pour consommer beaucoup moins de RAM et démarrer quasi instantanément. Depuis le 10 décembre, les abonnés Nitro peuvent la tester sur PC, Mac, Android et iPhone, avec environ 200 Mo de RAM annoncés par Discord, contre 600 Mo et plus pour l'ancienne appli au repos.
+
+Et toi, Discord reste ouvert pendant que tu joues ? 👇
+
+Source : Discord (page d'aide Phoenix), relayé par Tom's Hardware et Windows Forum (11–12 décembre 2026).
+
+#tech #technologie #actu #jeuxvideo #discord
