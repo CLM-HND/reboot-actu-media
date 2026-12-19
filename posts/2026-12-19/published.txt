@@ -1,4 +1,5 @@
-statut : en cours
+statut : publié
 date : 2026-12-19
-début : 07:58:05 (Paris)
+heure : 07:59:14 (Paris)
+media_id : 18092967857288852
 commit médias : 0fc08c34ee6ada86a419eff6e88db63c6a559c43
