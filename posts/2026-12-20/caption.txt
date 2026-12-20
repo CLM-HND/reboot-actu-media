@@ -1,0 +1,7 @@
+Faille Govee : les lumières LED et objets connectés de la marque, soit 37,6 millions d'appareils, pouvaient être piratés à distance, et 14,7 millions d'adresses e-mail étaient accessibles. Révélées le 17 décembre par le chercheur Sammy Azdoufal, les failles critiques sont corrigées, et Govee dit n'avoir trouvé aucune trace d'attaque.
+
+Et toi, t'as des objets connectés dans ta chambre ? 👇
+
+Source : Android Authority et Malwarebytes (17-18 décembre 2026).
+
+#tech #technologie #actu #cybersecurite #maisonconnectee
