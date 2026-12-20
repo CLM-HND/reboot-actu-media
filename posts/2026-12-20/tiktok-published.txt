@@ -1,1 +1,4 @@
-statut : en cours
+statut : publié (programmé via Metricool)
+heure programmée : 2026-12-20 12:22 Europe/Paris
+post_id : 476872479
+plannerUrl : https://app.metricool.com/planner/calendar?blogId=8071426&openWithPostUuid=4470800221256765079
