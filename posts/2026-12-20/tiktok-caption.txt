@@ -1,0 +1,7 @@
+Faille Govee : 37,6 millions de lumières LED et objets connectés pouvaient être pilotés à distance par un pirate, et la clé secrète de l'appli, c'était… « GoveeHome ». C'est corrigé, et Govee dit n'avoir vu aucune attaque.
+
+T'as des objets connectés dans ta chambre ? Dis-le en commentaire 👇
+
+Source : Android Authority et Malwarebytes (17-18 décembre 2026).
+
+#tech #technologie #actu #info #apprendresurtiktok #cybersecurite #securite #maisonconnectee
