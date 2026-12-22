@@ -1,4 +1,4 @@
-Cyberattaque E.Leclerc : la base de données de la carte de fidélité a été piratée, et nom, date de naissance, adresse, téléphone et e-mail des clients concernés ont fuité. Selon Leclerc, ni la carte bancaire, ni les mots de passe, ni le code secret ne sont touchés… mais gare aux faux SMS « Leclerc ».
+Cyberattaque E.Leclerc : la base de données de la carte de fidélité a été piratée, et nom, date de naissance, adresse, téléphone et e-mail des clients concernés ont fuité. Selon Leclerc, ni les données bancaires, ni les mots de passe, ni le code secret ne sont touchés… mais gare aux faux SMS « Leclerc ».
 
 T'as reçu le mail d'alerte ? Dis-le en commentaire 👇
 
