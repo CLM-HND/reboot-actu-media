@@ -1,2 +1,7 @@
-statut : en cours
+statut : publié (programmé)
 date : 2026-12-23
+réseau : tiktok
+programmé à : 2026-12-23 12:22 (Europe/Paris)
+metricool_id : 482169968
+uuid : -495383956050262355
+plannerUrl : https://app.metricool.com/planner/calendar?blogId=8071426&openWithPostUuid=-495383956050262355
