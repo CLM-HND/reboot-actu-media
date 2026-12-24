@@ -1,2 +1,5 @@
-statut : en cours
+statut : publié (programmé via Metricool)
 date : 2026-12-24
+heure programmée : 2026-12-24T12:21:00 Europe/Paris
+id Metricool : 484032222
+plannerUrl : https://app.metricool.com/planner/calendar?blogId=8071426&openWithPostUuid=-3329869380950079660
