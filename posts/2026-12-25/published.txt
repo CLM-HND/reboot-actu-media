@@ -1,3 +1,4 @@
-statut : en cours
-date : 2026-12-25 07:58
+statut : publié
+date : 2026-12-25 07:59
 type : carrousel
+media_id : 18136279399755436
