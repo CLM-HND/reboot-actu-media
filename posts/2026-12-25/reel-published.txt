@@ -1,3 +1,4 @@
-statut : en cours
-date : 2026-12-25 07:59
+statut : publié
+date : 2026-12-25 08:00
 type : reel
+media_id : 18385353466246202
