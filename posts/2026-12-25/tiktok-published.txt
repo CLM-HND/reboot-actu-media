@@ -1,1 +1,6 @@
-statut : en cours
+statut : publié (programmé via Metricool)
+date : 2026-12-25 12:21 (Europe/Paris)
+type : video
+metricool_id : 485421509
+uuid : 1409694191620804474
+plannerUrl : https://app.metricool.com/planner/calendar?blogId=8071426&openWithPostUuid=1409694191620804474
