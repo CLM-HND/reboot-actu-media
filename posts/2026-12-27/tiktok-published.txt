@@ -1,1 +1,5 @@
-statut : en cours
+statut : publié (programmé dans Metricool)
+post_id : 488033527
+contenu : reel 2026-12-27 (Roblox)
+programmé : 2026-12-27 12:21 Europe/Paris
+plannerUrl : https://app.metricool.com/planner/calendar?blogId=8071426&openWithPostUuid=2409306673706845971
