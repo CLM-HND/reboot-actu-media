@@ -1,3 +1,4 @@
-statut : en cours
+statut : publié
+media_id : 18114413521933538
 contenu : carrousel 2026-12-27 (8 images)
-début : 2026-12-27 07:58:18 CET
+publié : 2026-12-27 07:59:24 CET
