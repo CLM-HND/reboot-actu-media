@@ -1,0 +1,7 @@
+Cyberattaque sur amendes.gouv.fr : le site pour payer ses PV a été piraté et le paiement en ligne est suspendu depuis le 24 décembre. Le fichier contiendrait 2,7 millions de numéros d'amendes et, pour plus d'un million de dossiers, une partie du numéro de carte bancaire.
+
+Tu paies encore tes PV en ligne ? Dis-le en commentaire 👇
+
+Source : ministère de l'Intérieur et parquet de Paris (via AFP, Ouest-France), FrenchBreaches, Clubic.
+
+#tech #technologie #actu #cybersecurite #piratage
