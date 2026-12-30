@@ -1,3 +1,4 @@
-statut : en cours
-début : 2026-12-30 07:59:11 (Paris)
+statut : publié
+media_id : 18000342102117469
+publié le : 2026-12-30 08:00:03 (Paris)
 commit des médias : 574a6df69ba5fa6d9b44af6c3144fc73c45cef4f
