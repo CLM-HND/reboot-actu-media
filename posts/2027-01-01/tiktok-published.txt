@@ -1,2 +1,6 @@
-statut : en cours
+statut : publié (programmé via Metricool)
 date : 2027-01-01
+heure programmée : 2027-01-01 12:22 Europe/Paris
+post Metricool : 497563191
+plannerUrl : https://app.metricool.com/planner/calendar?blogId=8071426&openWithPostUuid=-2208891434354062664
+média : reel.mp4 @ c353a3a1c0d158051852e6f29dac3939f89cd41b
