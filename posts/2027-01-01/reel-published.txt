@@ -1,4 +1,5 @@
-statut : en cours
+statut : publié
 date : 2027-01-01
+media_id : 18119729021274077
 commit médias : caa81a152202f06aef01ef26344e17cc06348a31
-horodatage : 2027-01-01 08:00:09 CET
+horodatage : 2027-01-01 08:01:04 CET
