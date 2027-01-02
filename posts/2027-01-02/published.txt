@@ -1,2 +1,3 @@
-statut : en cours
-début : 2027-01-02 07:58:21 CET
+statut : publié
+media_id : 18187277857427472
+publié : 2027-01-02 08:00:06 CET
