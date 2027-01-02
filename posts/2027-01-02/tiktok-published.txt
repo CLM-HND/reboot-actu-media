@@ -1,3 +1,6 @@
-statut : en cours
+statut : publié (programmé)
 date : 2027-01-02
 réseau : tiktok
+heure programmée : 2027-01-02 12:21 (Europe/Paris)
+id Metricool : 499272265
+plannerUrl : https://app.metricool.com/planner/calendar?blogId=8071426&openWithPostUuid=6341314406401461171
